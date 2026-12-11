@@ -241,7 +241,6 @@ dashboard_panel_aps <- function() {
                   )
                 ),
                 card(
-                  width = 12,
                   plotlyOutput("plotHeadline") %>% spinner()
                 ),
                 dataTableOutput("tabHeadline")
@@ -261,7 +260,7 @@ dashboard_panel_aps <- function() {
                   plotOutput("plotAlevelAps") %>% spinner()
                 )
               ),
-              DTOutput("tabApsAll")
+              dataTableOutput("tabApsAll")
             )
           ),
           tabPanel(
@@ -294,7 +293,7 @@ dashboard_panel_aps <- function() {
                   plotOutput("plotMaleAlAPS") %>% spinner()
                 )
               ),
-              DTOutput("tabFm")
+              dataTableOutput("tabFm")
             )
           )
         )
@@ -622,7 +621,7 @@ dashboard_panel_ms <- function() {
         ),
         card(
           card_body(
-            style = "overflow: visible;",
+            # style = "overflow: visible;",
             class = "border-0 shadow-none",
             layout_columns(
               selectizeInput(
@@ -691,8 +690,7 @@ dashboard_panel_ms <- function() {
           )
         )
       ),
-      column(
-        width = 12,
+      gov_main_layout(
         tabsetPanel(
           id = "tabsetpanel3",
           tabPanel(
@@ -702,12 +700,11 @@ dashboard_panel_ms <- function() {
             gov_main_layout(
               textOutput("textSubMs"),
               card(
-                width = 12,
                 plotlyOutput("plotSubjectMs") %>% spinner(),
                 p("Note: The number of students from 2009/10 to 2017/18 has been calculated from rounded data, so less precise than the number of students
                   from 2018/19 to 2025/26")
               ),
-              DTOutput("tabMs")
+              dataTableOutput("tabMs")
             )
           )
         )

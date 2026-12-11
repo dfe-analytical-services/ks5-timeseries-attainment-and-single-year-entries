@@ -13,10 +13,12 @@ shhh <- suppressPackageStartupMessages # It's a library, so shhh!
 shhh(library(shiny))
 shhh(library(bslib))
 shhh(library(rstudioapi))
+
 # Custom packages
 shhh(library(dfeR))
 shhh(library(dfeshiny))
 shhh(library(shinyGovstyle))
+
 # Data and string manipulation
 shhh(library(readr))
 shhh(library(dplyr))
@@ -25,8 +27,6 @@ shhh(library(stringr))
 # Creating charts and tables
 shhh(library(ggplot2))
 shhh(library(plotly))
-shhh(library(ggiraph))
-shhh(library(sf))
 shhh(library(DT))
 shhh(library(tidyr))
 shhh(library(hrbrthemes))
@@ -36,11 +36,9 @@ shhh(library(htmltools))
 shhh(library(reactable))
 shhh(library(svglite))
 shhh(library(afcharts))
-
 shhh(library(ggrepel))
 shhh(library(showtext))
 shhh(library(openxlsx))
-
 
 # shiny extensions
 shhh(library(shinyjs))

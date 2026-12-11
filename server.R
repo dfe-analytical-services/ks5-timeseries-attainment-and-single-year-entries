@@ -274,18 +274,19 @@ server <- function(input, output, session) {
       extens = "Buttons",
       options = (
         list(
-          infor = F, paging = F,
+          info = F, paging = F,
           searching = F,
-          stripClasses = F,
+          stripClasses = NULL,
           lengthChange = F,
           scrollY = "260px",
           scrollX = T,
           scrollCollapse = T,
           dom = "Bfrtip",
-          buttons = (c("copy", "csv", "excel")),
-          class = "display"
-      )),
-      rownames = FALSE
+          buttons = c("copy", "csv", "excel")
+        )
+      ),
+      rownames = FALSE,
+      class = "display"
     )
   })
 
@@ -442,7 +443,7 @@ server <- function(input, output, session) {
           scrollX = T,
           scrollCollapse = T,
           dom = "Bfrtip",
-          buttons = (c("copy", "csv", "excel")),
+          buttons = c("copy", "csv", "excel"),
           class = "display"
       )),
       rownames = FALSE
@@ -820,7 +821,7 @@ server <- function(input, output, session) {
           scrollX = T,
           scrollCollapse = T,
           dom = "Bfrtip",
-          buttons = (c("copy", "csv", "excel")),
+          buttons = c("copy", "csv", "excel"),
           class = "display"
       )),
       rownames = FALSE
@@ -961,10 +962,11 @@ server <- function(input, output, session) {
           scrollX = T,
           scrollCollapse = T,
           dom = "Bfrtip",
-          buttons = (c("copy", "csv", "excel")),
-          class = "display"
-      )),
-      rownames = FALSE
+          buttons = c("copy", "csv", "excel")
+        )
+      ),
+      rownames = FALSE,
+      class = "display"
     )
   })
 
